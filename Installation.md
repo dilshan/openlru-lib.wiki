@@ -31,7 +31,7 @@ Outputs are placed in `build/`:
 | `build/gtk_probe`   | Sample application (list sensors, test the link) |
 | `build/gtk_capture` | Sample application (capture image and template) |
 
-If GTK is missing, `make lib` and `make test` still work.
+If GTK is missing, `make lib` still work.
 
 ## Install system-wide (optional)
 
