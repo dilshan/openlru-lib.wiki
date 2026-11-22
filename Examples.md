@@ -1,6 +1,6 @@
 # Examples
 
-Two GTK 3 programs live in `examples/`. Build them with `make` (needs `libgtk-3-dev`) and run from the `openlru-lib` directory.
+Two [GTK 3 programs live in `examples/`](https://github.com/dilshan/openlru-lib/tree/main/examples). Build them with `make` (needs `libgtk-3-dev`) and run from the `openlru-lib` directory.
 
 ## gtk_probe
 
