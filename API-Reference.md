@@ -6,7 +6,7 @@ Every function that can fail returns an [`olru_status`](API-Errors-and-Diagnosti
 
 ## Function index
 
-### Probing and opening ([details](API-Probing-and-Opening))
+### [Probing and opening](API-Probing-and-Opening)
 
 | Function | Purpose |
 |---|---|
@@ -15,7 +15,7 @@ Every function that can fail returns an [`olru_status`](API-Errors-and-Diagnosti
 | [`olru_close`](API-Probing-and-Opening#olru_close) | release the sensor |
 | [`olru_link_check`](API-Probing-and-Opening#olru_link_check) | re-run the handshake |
 
-### Reading fingerprints ([details](API-Reading-Fingerprints))
+### [Reading fingerprints](API-Reading-Fingerprints)
 
 | Function | Purpose |
 |---|---|
@@ -24,14 +24,14 @@ Every function that can fail returns an [`olru_status`](API-Errors-and-Diagnosti
 | [`olru_read_image`](API-Reading-Fingerprints#olru_read_image) | download the 256×288 image |
 | [`olru_read_template`](API-Reading-Fingerprints#olru_read_template) | have the sensor extract a 256-byte template and read it |
 
-### Image export ([details](API-Image-Export))
+### [Image export](API-Image-Export)
 
 | Function | Purpose |
 |---|---|
 | [`olru_image_to_bmp`](API-Image-Export#olru_image_to_bmp) | raw image → BMP in memory |
 | [`olru_image_save_bmp`](API-Image-Export#olru_image_save_bmp) | raw image → `.bmp` file |
 
-### Diagnostics ([details](API-Errors-and-Diagnostics))
+### [Diagnostics](API-Errors-and-Diagnostics)
 
 | Function | Purpose |
 |---|---|
